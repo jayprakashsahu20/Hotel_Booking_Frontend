@@ -1,0 +1,244 @@
+.bookings-page {
+  padding-top: 32px;
+}
+
+.bookings-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.bookings-header h1 {
+  font-size: clamp(26px, 3.5vw, 36px);
+}
+
+.bookings-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 14px;
+  margin-bottom: 24px;
+}
+
+.tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.tab-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.tab-btn.active {
+  background: var(--bg-dark);
+  color: #fff;
+  border-color: var(--bg-dark);
+}
+
+.tab-count {
+  padding: 1px 7px;
+  border-radius: var(--radius-full);
+  background: rgba(120, 113, 108, 0.16);
+  font-size: 11px;
+}
+
+.tab-btn.active .tab-count {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.bookings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.booking-card {
+  padding: 18px;
+  display: grid;
+  grid-template-columns: 180px 1fr auto;
+  gap: 20px;
+  align-items: center;
+}
+
+.booking-thumb {
+  width: 180px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
+.booking-top-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.booking-ref {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.booking-info h3 {
+  font-size: 22px;
+}
+
+.booking-info h3:hover {
+  color: var(--accent-primary);
+}
+
+.booking-room-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin: 3px 0 10px;
+}
+
+.booking-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.booking-meta-row span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.booking-actions-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 14px;
+}
+
+.booking-total {
+  text-align: right;
+}
+
+.booking-total span {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.booking-total strong {
+  font-size: 22px;
+}
+
+.booking-btns {
+  display: flex;
+  gap: 8px;
+}
+
+.saved-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.empty-state {
+  padding: 56px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.empty-state p {
+  color: var(--text-secondary);
+  max-width: 420px;
+}
+
+/* Receipt Modal */
+.receipt-modal {
+  width: 100%;
+  max-width: 500px;
+  padding: 28px;
+}
+
+.receipt-details,
+.receipt-totals {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 0;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 13px;
+}
+
+.receipt-details > div,
+.receipt-totals > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.receipt-details span,
+.receipt-totals span {
+  color: var(--text-secondary);
+}
+
+.receipt-grand-total {
+  padding-top: 10px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 16px;
+}
+
+.receipt-footer {
+  margin-top: 14px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+@media (max-width: 960px) {
+  .saved-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 780px) {
+  .booking-card {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-thumb {
+    width: 100%;
+    height: 190px;
+  }
+
+  .booking-actions-col {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding-top: 12px;
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .saved-grid {
+    grid-template-columns: 1fr;
+  }
+}
